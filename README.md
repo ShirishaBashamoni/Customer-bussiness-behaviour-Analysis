@@ -28,7 +28,7 @@ The interactive Power BI dashboard includes:
 
 ## 📊 Dashboard Preview
 
-![Customer Business Behaviour Analysis Dashboard](customer-business-behaviour-dashboard.png)
+![Customer Business Behaviour Analysis Dashboard](customer-behaviour-dashboard.png)
 
 ## 🎯 Project Objectives
 - Understand customer purchasing behaviour.
